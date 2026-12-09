@@ -7,7 +7,7 @@
   caution/marginal; green = within tolerance; white = neutral alternative states; blue = advisory only.
 - Keep to about **4 colours per screen** and 7 across related screens. One meaning per colour.
 - Avoid red/green as the only distinction; avoid saturated blue for text on dark backgrounds; keep good contrast.
-- *Our resolution of FAA vs PAS on green:* normal is neutral grey (PAS). Green is not needed to say "OK";
+- *Our resolution of FAA vs Hollifield on green:* normal is neutral grey (Hollifield). Green is not needed to say "OK";
   blue marks active/advisory states, which FAA allows.
 
 **Graphs (5.6.3.3)**

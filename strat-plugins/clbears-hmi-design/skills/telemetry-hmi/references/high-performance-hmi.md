@@ -1,4 +1,5 @@
-# Hollifield & Perez (PAS, 2012): High Performance HMI
+# Hollifield & Perez (2012): High Performance HMI
+*Published by PAS Inc., an HMI consultancy. Not UBC Solar's PAS subteam; the skill cites it as Hollifield.*
 *White paper "High Performance Graphics to Maximize Operator Effectiveness", v2.0. Paraphrased.*
 
 **Problem.** Typical control graphics are schematic pictures covered in numbers (data, not information),
@@ -18,6 +19,8 @@ use bright colour for normal states, have few trends and no hierarchy. Operators
 - *No* 3D, animation (spinning pumps), colour-coded pipes or big unit callouts.
 - *Display hierarchy:* L1 overview of the whole span of control (KPIs, no control actions), L2 unit
   control, L3 unit detail, L4 diagnostics. Consistent navigation between them.
+  For us: L1 = a status table for several boards (the pit screen in `examples/sunlink_cascadia_mobile.py`), L2 = a board's
+  dashboard, L4 = its collapsed raw/diagnostic row.
 - *Abnormal-situation graphics* for specific procedures help more than general screens.
 
 **Evidence.** EPRI simulator test with experienced power-plant operators: HP graphics improved detection

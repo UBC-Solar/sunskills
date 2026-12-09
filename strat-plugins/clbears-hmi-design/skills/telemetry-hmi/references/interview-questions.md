@@ -21,6 +21,7 @@ what UBC Solar's sunlink boards were designed for (2026); change them when the a
 | What counts as abnormal where firmware has no limit? | Propose a value with its reasoning, e.g. "< 4 GPS satellites (no 3D fix)", "CAN bus load >= 70 %" | Judgement thresholds must be the users', not the designer's |
 | What must be noticed out of the corner of the eye? | Active faults · Link lost · Warnings too · Only faults | Goes on the full-width banner; everything else stays quiet |
 | Where and how is it viewed? | Pit laptop (~15", daylight) · Big screen in the pit tent · Desk monitor · Phone | Text size, panel density, contrast |
+| How much should one screen hold? | Roomy: big panels, a few key values, scroll for the rest · Dense: everything for these boards on one screen, small tiles · Dense overview on top of roomy detail pages | Density is chosen, not assumed (SKILL.md method step 4). Recommend dense when one person watches several boards up close and it is their main task; roomy when it is read from a distance or alongside the radio. Skip the question when round 1 already settles it, and say which you chose |
 | What time range do they look at? | Last 5 min live · Whole session · A specific test window | Trend lengths, what "CLEARED" means, refresh rate |
 
 ## Checkpoints (during and after)
